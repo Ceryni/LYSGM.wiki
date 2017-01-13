@@ -12,7 +12,7 @@ For tutorials that by the end, you have a fully functional game with a definite 
 ##GML Programming Style/Method Tutorials
 For Tutorials that don't relate to a specific Game mechanic, but refer to generic programming methodologies, ideas, styles, what have you.
 - [Finite State Machines](https://www.reddit.com/r/gamemaker/comments/353aq6/tutorialexample_finite_state_machines_the_most/)
-  - By (PixelatedPope)[https://www.reddit.com/user/PixelatedPope]
+  - By [PixelatedPope](https://www.reddit.com/user/PixelatedPope)
 
 ##From YoYo Games
 For official information/posts/articles/docs from YoYo Games. I know some people just outright prefer things straight from the horses mouth. YoYo == horse.
