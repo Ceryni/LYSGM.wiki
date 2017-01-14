@@ -29,7 +29,9 @@ For tutorials that are focused on mechanics that could belong in many different 
 
 ##Full Game Tutorial
 For tutorials that by the end, you have a fully functional game with a definite start, goal, and end.
-- //TODO
+- [Make Your First Game!] (https://www.youtube.com/playlist?list=PLPRT_JORnIuo-DyoWbB7LBrhqlJnsltJq)
+  - By [Shaun Spalding](https://www.youtube.com/user/999Greyfox)
+  - Assumes zero experience in GMS, building an Asteroids clone
 
 ##GML Programming Style/Method Tutorials
 For Tutorials that don't relate to a specific Game mechanic, but refer to generic programming methodologies, ideas, styles, what have you.
